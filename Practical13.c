@@ -1,0 +1,10 @@
+html>
+<title>Course Cards</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial; background-color: lightgray; }
+.card { width: 250px; padding: 15px; margin: 10px; border: 1px solid black; background: white; } </style>
+</head>
+<body>
+<h1>Our Courses</h1>
+<div class="card"><h2>HTML and CSS</h2><p>Learn website design.</p><button>View</button></div>
