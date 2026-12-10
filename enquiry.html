@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send an enquiry to Saffron & Stone: table bookings, events, catering and feedback.">
+  <title>Make an Enquiry | Saffron &amp; Stone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Same stylesheet as the home page, plus the enquiry-only styles -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enquiry.css">
+</head>
+<body class="enquiry-page">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#home" aria-label="Saffron and Stone home">
+        <span class="brand-mark">S<span>&amp;</span>S</span>
+        <span class="brand-name">SAFFRON <i>&amp;</i> STONE<small>FRESH • LOCAL • SEASONAL</small></span>
+      </a>
+
+      <!-- Links go back to the sections of the home page -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">Our story</a>
+        <a href="index.html#menu">Menu</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="index.html#contact">Find a table <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="enquiry-hero">
+      <div class="container">
+        <p class="eyebrow"><span></span> WE'D LOVE TO HEAR FROM YOU</p>
+        <h1>Tell us about your <em>visit.</em></h1>
+        <p>Planning a dinner, a birthday or a team lunch? Fill in the form and we will get back to you within one working day.</p>
+      </div>
+    </section>
+
+    <section class="enquiry-section">
+      <div class="container enquiry-grid">
+
+        <aside class="enquiry-info">
+          <h2>Prefer to talk?</h2>
+          <div class="info-block"><span>CALL US</span><a href="tel:+919501896548">+91 9501896548</a></div>
+          <div class="info-block"><span>EMAIL</span><a href="mailto:prince07yadavv@gmail.com">prince07yadavv@gmail.com</a></div>
+          <div class="info-block"><span>FIND US</span><p>24 Garden Lane, City Centre<br>Panchkula, India – 134109</p></div>
+          <div class="info-block"><span>OPEN</span><p>Monday – Sunday<br>12:00 PM – 11:00 PM</p></div>
+        </aside>
+
+        <!-- The form opens the visitor's email app with the details filled in -->
+        <form class="enquiry-form" action="mailto:prince07yadavv@gmail.com?subject=Enquiry%20from%20website" method="post" enctype="text/plain">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="Name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="mobile" pattern="[7-9]{1}[0-9]{9}" maxlength="10" autocomplete="tel" required placeholder="Enter a valid number">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="Email" autocomplete="email" required>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="type">Enquiry about</label>
+              <select id="type" name="Enquiry type">
+                <option>Table booking</option>
+                <option>Birthday or private event</option>
+                <option>Catering</option>
+                <option>Feedback</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="guests">Number of guests</label>
+              <input type="number" id="guests" name="Guests" min="1" max="100" value="2">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input type="date" id="date" name="Date">
+          </div>
+
+          <div class="field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="Message" rows="5" placeholder="Tell us anything that will help us prepare, like allergies or a special occasion." required></textarea>
+          </div>
+
+          <button class="button button-gold" type="submit">Send enquiry <span>↗</span></button>
+          <p class="form-note">Your email app will open with this message ready to send.</p>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="index.html#home">
+        <span class="brand-mark">S<span>&amp;</span>S</span>
+        <span class="brand-name">SAFFRON <i>&amp;</i> STONE<small>FRESH • LOCAL • SEASONAL</small></span>
+      </a>
+      <p>Good food. Good people. Good times.</p>
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Saffron &amp; Stone. All rights reserved.</span><span>MADE WITH A PINCH OF LOVE.</span></div>
+  </footer>
+</body>
+</html>
